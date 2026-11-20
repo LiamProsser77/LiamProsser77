@@ -80,3 +80,10 @@ Thanks to everyone who has contributed to [GronnFalk](https://github.com/LiamPro
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=LiamProsser77&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 </p>
+
+## Please also check out
+
+[![SomecuberLol](https://github.com/SomecuberLol.png?size=80)](https://github.com/SomecuberLol)
+
+### SomecuberLol's profile, 
+<p>He is the first GronnFalk user who have created an instance https://zelyonyysokol.onrender.com/!</p>
