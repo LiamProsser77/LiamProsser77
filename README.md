@@ -35,6 +35,7 @@ I'm Liam Prosser, a backend developer and open-source creator. Founder of **Gron
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ruby&perline=1" width="48" height="48" alt="Ruby" />
   <img src="https://skillicons.dev/icons?i=html&perline=1" width="48" height="48" alt="HTML" />
+  <img src="rebol-3d-128x128-3814215482.png" width="48" height="48" alt="Rebol" />
   <img src="https://skillicons.dev/icons?i=python&perline=1" width="48" height="48" alt="Python" />
   <img src="https://skillicons.dev/icons?i=rust&perline=1" width="48" height="48" alt="Rust" />
   <img src="https://skillicons.dev/icons?i=js&perline=1" width="48" height="48" alt="JavaScript" />
