@@ -38,7 +38,7 @@
 </p>
 
 ## GronnFalk
-<p><a href="https://github.com/LiamProsser77/gronnfalk">GronnFalk</a> is an open source private metasearch engine that is easy to host and deploy, it has no dumb AI overviews, no unnecessary tracking, and no annoying ads that get in your way this is YOUR results.</p>
+<p><a href="https://github.com/LiamProsser77/gronnfalk">GronnFalk</a> is an open source private metasearch engine that is easy to host and deploy, it has no dumb AI overviews, no unnecessary tracking, and no annoying ads that get in your way, this is YOUR results.</p>
 
 ## Social
 
