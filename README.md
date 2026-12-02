@@ -47,3 +47,15 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=LiamProsser77&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 </p>
+
+## Massive thank you to:
+
+<a href="https://github.com/AMC-official">
+  <img src="https://github.com/AMC-official.png"
+       width="100"
+       height="100"
+       style="border-radius: 50%;"
+       alt="AMC-official profile picture">
+</a>
+
+### [AMC-official](https://github.com/AMC-official)
