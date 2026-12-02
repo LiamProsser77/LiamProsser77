@@ -48,14 +48,32 @@
   <img src="https://streak-stats.demolab.com?user=LiamProsser77&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 </p>
 
+
+
+
 ## Massive thank you to:
 
-<a href="https://github.com/AMC-official">
-  <img src="https://github.com/AMC-official.png"
-       width="100"
-       height="100"
-       style="border-radius: 50%;"
-       alt="AMC-official profile picture">
-</a>
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/AMC-official">
+        <img src="https://github.com/AMC-official.png" width="100" height="100" style="border-radius:50%;" alt="AMC-official">
+        <br><b>AMC-official</b>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/SomecuberLol">
+        <img src="https://github.com/SomecuberLol.png" width="100" height="100" style="border-radius:50%;" alt="SomecuberLol">
+        <br><b>SomecuberLol</b>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/asciimoo">
+        <img src="https://github.com/asciimoo.png" width="100" height="100" style="border-radius:50%;" alt="asciimoo">
+        <br><b>asciimoo</b>
+      </a>
+    </td>
+  </tr>
+</table>
 
-### [AMC-official](https://github.com/AMC-official)
+
