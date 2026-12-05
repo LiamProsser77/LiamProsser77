@@ -33,9 +33,10 @@
   <img src="https://skillicons.dev/icons?i=github&perline=1" width="48" alt="GitHub" />
   <img src="https://skillicons.dev/icons?i=supabase&perline=1" width="48" alt="Supabase" />
   <img src="https://skillicons.dev/icons?i=linux&perline=1" width="48" alt="Linux" />
-  <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/OpenSUSE_Logo.svg" width="48" alt="openSUSE" />
-  <img src="https://skillicons.dev/icons?i=windows&perline=1" width="48" alt="Windows" />
-</p>
+
+
+## The OS stack
+<img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/OpenSUSE_Logo.svg" width="48" alt="openSUSE" /> <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Puppy_logo.svg" width="48" alt="Puppy Linux" />
 
 ## GronnFalk
 <p><a href="https://github.com/LiamProsser77/gronnfalk">GronnFalk</a> is an open source private metasearch engine that is easy to host and deploy, it has no dumb AI overviews, no unnecessary tracking, and no annoying ads that get in your way, this is YOUR results.</p>
@@ -78,5 +79,3 @@
 
 ## Also
 Please do not email me for job interviews if I get one more job interview I will delete all reviews, thank you.
-
-
