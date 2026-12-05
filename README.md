@@ -35,7 +35,7 @@
   <img src="https://skillicons.dev/icons?i=linux&perline=1" width="48" alt="Linux" />
 
 
-## The OS stack
+## OS stack
 <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/OpenSUSE_Logo.svg" width="48" alt="openSUSE" /> <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Puppy_logo.svg" width="48" alt="Puppy Linux" />
 
 ## GronnFalk
